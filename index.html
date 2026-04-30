@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Uncommon tools, by design — A Vanguard floor lead's morning</title>
-<meta name="description" content="A working frontline tool for Vanguard managers, built with a plain-English prompt. No code. No IT ticket. Just operator judgment.">
+<meta name="description" content="A working frontline tool for Vanguard managers, built with a plain-English prompt. Bench-made software, by the people who do the work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -466,6 +466,25 @@
     padding: 40px 44px;
     margin: 40px 0;
   }
+
+  .bridge-note {
+    background: var(--paper-warm);
+    border-left: 3px solid var(--brass);
+    padding: 24px 32px;
+    margin: 0 0 40px;
+  }
+  .bridge-note p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--char-soft);
+    font-style: italic;
+    font-weight: 400;
+  }
+  .bridge-note p em {
+    color: var(--brass-deep);
+    font-weight: 500;
+  }
   .template-card pre {
     font-family: 'Cormorant Garamond', Georgia, serif;
     font-size: 19px;
@@ -582,8 +601,8 @@
 <div class="hero">
   <div class="container-narrow">
     <div class="hero-eyebrow">Uncommon. By Design.</div>
-    <h1 class="hero-title">A tool from the floor, <em>not the IT queue.</em></h1>
-    <p class="hero-lede">Bench-made software for the people who actually do the work. Built with seven sentences of plain English. No code. No project plan. Try it below.</p>
+    <h1 class="hero-title">Bench-made software, <em>by the people who do the work.</em></h1>
+    <p class="hero-lede">A working tool for the people closest to the work — built with seven sentences of plain English. No code. No project plan. Try it below.</p>
     <div class="hero-tag">See it work</div>
   </div>
 </div>
@@ -671,7 +690,7 @@
     </div>
 
     <div class="read-aside">
-      <p>Seven sentences. No code. No flowchart. No requirements document. Nothing the IT queue would ever see.</p>
+      <p>Seven sentences. No code. No flowchart. No requirements document. Just instructions, the way you'd write them for a new hire.</p>
       <div class="pull">If you can write a memo to your team, you can write a tool.</div>
       <p>The prompt above isn't software. It's a senior operator's mental model, written down. Once it's written down, an AI can use it to think the same way — and that thinking becomes the tool.</p>
       <p>The interface, the buttons, the live recommendation — all of that gets built by describing the same thing in slightly more detail. The hard part was already done by the operator who wrote the seven sentences.</p>
@@ -684,6 +703,10 @@
     <div class="section-eyebrow"><span class="num">iii.</span><span>Make it your own</span></div>
     <h2>Take the template. <em>Fill in the blanks.</em></h2>
     <p class="section-intro">Copy the template. Open Claude. Paste it. Replace the underlined parts with your role and your work. You'll have a working draft of your own tool before lunch.</p>
+
+    <div class="bridge-note">
+      <p>The five problem types in the tool above aren't the limit — <em>they're the shortcuts.</em> The prompt underneath handles whatever you describe. To prove it: take this template, paste it into Claude, and try a problem the tool doesn't have a button for.</p>
+    </div>
 
     <div class="template-card">
       <pre id="template-text">You're a senior <span class="blank">role</span> at <span class="blank">your operation</span>. You have <span class="blank">years</span> years of experience.
