@@ -1,5 +1,10 @@
 # Bench-made software
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-9C7234.svg?style=flat-square)](LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/Live-katadhin.github.io%2Fvanguard--floor--lead-1A1612?style=flat-square)](https://katadhin.github.io/vanguard-floor-lead/)
+[![No build step](https://img.shields.io/badge/Build-None_required-5E6644?style=flat-square)](#)
+[![Made with](https://img.shields.io/badge/Made_with-Plain_English-6F4E1F?style=flat-square)](#)
+
 > A working frontline tool for a Vanguard Furniture floor lead — built with seven sentences of plain English. No code framework. No project plan. Just operator judgment, written down.
 
 **Live demo:** [katadhin.github.io/vanguard-floor-lead](https://katadhin.github.io/vanguard-floor-lead/)
@@ -75,6 +80,12 @@ Everything else — typography, colors, layout — should stay roughly as-is unl
 - Not a finished tool — it's an existence proof
 
 The goal is to show that the gap between "I have a problem worth solving" and "I have a working tool" is now hours, not months. What an operator does with that gap is their call.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+Use it, change it, fork it, ship it. The only thing asked: keep the copyright notice. Take this template, adapt it to your own shop, your own role, your own customers — that's exactly what it's for.
 
 ## Built by
 
